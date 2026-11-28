@@ -57,11 +57,12 @@ a diff:
 
 ## How to use it
 
-This package is not published to the npm registry. Install a release's tarball
-from GitHub, which pins it by the integrity hash your lockfile records:
+Install the GitHub release tarball. Copy the exact npm command from the
+[latest release notes](https://github.com/curlewlabs-com/stale-translations/releases/latest).
+Your lockfile records the tarball's integrity hash.
 
 ```sh
-npm install https://github.com/curlewlabs-com/stale-translations/releases/download/v0.2.0/curlewlabs-com-stale-translations-0.2.0.tgz
+npm install 'https://github.com/curlewlabs-com/stale-translations/releases/download/<tag>/curlewlabs-com-stale-translations-<version>.tgz'
 ```
 
 Each release's notes give its tarball's SHA-512 integrity, and the tarball has a
